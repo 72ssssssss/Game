@@ -76,7 +76,7 @@
 <div id="game">
   <h1>Blocky Blast Puzzle</h1>
   <div id="top-bar">
-    <div id="score">คะแนน: 0 | สูงสุด: 99999999</div>
+    <div id="score">คะแนน: 0 | สูงสุด: 0</div>
     <button id="reset">เริ่มใหม่</button>
   </div>
   <div id="grid"></div>
@@ -271,7 +271,7 @@ document.getElementById('grid').addEventListener('drop',e=>{
   dragPieceIndex=null;
 });
 function restartGame(){
-  initBoard(); initPieces(); score=5; combo=5; turns=5;
+  initBoard(); initPieces(); score=0; combo=0; turns=;
   updateScoreDisplay(); drawBoard(); drawPieces();
   document.getElementById('overlay').style.display='none';
 }
